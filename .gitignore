@@ -1,0 +1,6 @@
+/Output/
+/.venv
+/.idea
+/__pycache__
+/Authentication/
+/tmp/
